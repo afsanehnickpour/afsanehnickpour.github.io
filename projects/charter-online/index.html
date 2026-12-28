@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en" data-theme="lime"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Charter Online | Afsaneh Nickpour</title><meta name="description" content="Making the most important button in a flight booking app easier to find, and adding live flight status."><meta name="author" content="Afsaneh Nickpour"><meta name="theme-color" content="#f9faf7"><meta property="og:title" content="Charter Online | Afsaneh Nickpour"><meta property="og:description" content="Making the most important button in a flight booking app easier to find, and adding live flight status."><meta property="og:type" content="website"><link rel="canonical" href="https://afsanehnickpour.github.io/projects/charter-online/"><link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="preload" href="/_astro/sora-latin-wght-normal.DdqRvwsR.woff2" as="font" type="font/woff2" crossorigin><script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/_astro/Base.DG-wxzr6.css"><script type="module" src="/_astro/page.VRunF7O0.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><nav class="nav" aria-label="Main"><a href="/" class="logo" aria-label="Portfolio, Afsaneh Nickpour, home"><img src="/logo.svg" width="36" height="36" alt=""><span>Portfolio</span></a><div class="nav-links"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a><a href="/#experience">Experience</a><a href="/contact/" class="nav-cta">Contact</a></div><button class="menu-btn" popovertarget="menu" aria-label="Menu"><i></i><i></i><i></i></button></nav><div id="menu" popover class="menu"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a><a href="/#experience">Experience</a><a href="/contact/" class="nav-cta">Contact</a></div></header><main id="main"><article class="wrap page-top case"><a class="back rise" href="/projects/"><svg class="icon" width="15" height="15" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M228,128a12,12,0,0,1-12,12H69l51.52,51.51a12,12,0,0,1-17,17l-72-72a12,12,0,0,1,0-17l72-72a12,12,0,0,1,17,17L69,116H216A12,12,0,0,1,228,128Z"/></svg>Back to Projects</a><h1 class="rise" style="--d:.08s">Charter Online</h1><p class="case-sum muted rise" style="--d:.14s">Making the most important button in a flight booking app easier to find, and adding live flight status.</p><div class="rise" style="--d:.2s"><a href="https://cafebazaar.ir/app/pdf.nanocard.charter506" class="btn btn-dark" target="_blank" rel="noopener"><span>Visit Website</span><span class="btn-icon"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg><svg class="icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></div><dl class="rise" style="--d:.24s"><div><dt>Services</dt><dd>Product design</dd></div><div><dt>Category</dt><dd>Travel</dd></div><div><dt>Client</dt><dd>Pishgaman Damaneh Fannavari</dd></div></dl><img class="case-img" src="/art-lime/charter-online.svg" alt="Charter Online design preview" width="1160" height="860" style="view-transition-name:art-charter-online"><div class="prose" data-reveal><h2 id="overview">Overview</h2>
+<ul>
+<li><strong>Problem:</strong> The ticket purchase button on the homepage was easy to miss, and colors and spacing were inconsistent across the app.</li>
+<li><strong>Solution:</strong> I reworked the colors and spacing, gave buying a ticket the most prominent place on the homepage, and designed a flight status feature.</li>
+<li><strong>Result:</strong> The homepage and flight status designs are in the app’s current store screenshots. I have no reliable usage data, so this case study covers the design decisions, not their measured effect.</li>
+</ul>
+<h2 id="context-and-role">Context and role</h2>
+<p>Charter Online is an Android flight booking app with about 93,000 installs on Cafebazaar, an Iranian Android app store, as of December 2026. It was an in-house product of Pishgaman Damaneh Fannavari, a software company in Mashhad that also built products for clients.</p>
+<p>I was the only designer on the app, from April 2023 to March 2024. I worked with its product manager and with Android and front-end developers.</p>
+<p>The app was already live when I joined, but it had no design files in Figma, so I had no earlier screens to build on. The goal was broad: give people a better experience.</p>
+<h2 id="the-problem">The problem</h2>
+<p>Two sources pointed to the homepage: calls to the support team, and a request from the product manager to make the purchase button easier to find. When I looked at the whole app, I found problems at two levels.</p>
+<p><strong>Across the app</strong>, the old colors failed WCAG contrast checks, and margins, padding and card sizes did not follow a standard.</p>
+<p><strong>On the homepage</strong>, the ticket purchase button was hard to notice, for three reasons:</p>
+<ul>
+<li>Its size was not standard.</li>
+<li>It did not have a fixed place on the screen.</li>
+<li>Its label did not stand out from the button color.</li>
+</ul>
+<h2 id="design-decisions">Design decisions</h2>
+<h3 id="1-fix-the-foundations-first">1. Fix the foundations first</h3>
+<p>I started with the parts every screen shares. I reworked the palette with WCAG AA as the target, standardized margins, padding and card sizes, and documented the rules in a style guide in Figma.</p>
+<p>The palette names each color by its role, such as primary, surface and outline, and has a light and a dark version. The same screens work in both, and people can switch from their profile.</p>
+<h3 id="2-make-buying-a-ticket-the-clearest-action">2. Make buying a ticket the clearest action</h3>
+<p>The homepage has many jobs: tickets, hotels, support, travel articles and more. I gave them different weights:</p>
+<ul>
+<li><strong>Buying a ticket</strong> has the largest card, near the top, with the only solid green button that has a label. It is visible without scrolling.</li>
+<li><strong>Booking a hotel</strong> sits beside it, with a paler button and part of its card off screen.</li>
+<li><strong>Everything else</strong> sits below, in six equal tiles and a banner.</li>
+</ul>
+<p><img src="/cases/charter-online/homepage-light-and-dark.webp" alt="Homepage in light and dark mode, with the green purchase button inside the largest card"></p>
+<p>These images show a revision from December 2026: the button label is now dark. It was white in the released app. I explain why under Looking back.</p>
+<h3 id="3-add-flight-status">3. Add flight status</h3>
+<p>People were calling support to ask what was happening with their flight. The answer belonged in the app, so I designed a place where they can check it themselves.</p>
+<p>The path is short: Flight information on the homepage, then an airport, then its flights. Tabs separate arrivals from departures, and domestic from international flights. People can also search by destination, airline or flight number.</p>
+<p><img src="/cases/charter-online/flight-status-path.webp" alt="From the homepage to the airport list and the departures of Mashhad airport"></p>
+<p>The status is the first thing people look for, so it is the only label with a color behind it. The scheduled and actual times sit below it.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Statuses in the design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Before departure</td>
+<td>On time, check-in open, check-in closed, boarding, ready to depart, departed</td>
+</tr>
+<tr>
+<td>Arrival</td>
+<td>Landing, arrival announced, landed</td>
+</tr>
+<tr>
+<td>Changes</td>
+<td>Delayed with the new time, cancelled</td>
+</tr>
+</tbody>
+</table>
+<p>Each status has its own color and is always written out, so nobody has to rely on color alone. Where it helps, the label also carries the detail people need next, such as the counter number.</p>
+<p><img src="/cases/charter-online/flight-status-cards.webp" alt="On time, cancelled and arrival announced cards in light and dark mode"></p>
+<h2 id="results">Results</h2>
+<p>I checked <a href="https://cafebazaar.ir/app/pdf.nanocard.charter506">the app’s Cafebazaar page</a> in December 2026, more than two years after I left. The app was last updated in October 2026, and its store screenshots still show:</p>
+<ul>
+<li>the homepage with the purchase button inside the ticket card</li>
+<li>the flight status screen with its colored, written statuses</li>
+<li>the light and dark modes</li>
+</ul>
+<p>I don’t have reliable numbers from after the changes, so I can’t say how much they affected ticket sales or the number of support calls.</p>
+<h2 id="looking-back">Looking back</h2>
+<p>The old design failed WCAG contrast checks throughout. The new palette was a clear step forward, but when I measured it again for this case study, the most important label had been missed.</p>
+<p>AA asks for at least 4.5:1 for text of this size. The white label on the purchase button did not reach it, so I changed the label to the dark color already used for the homepage tiles. The greens stayed the same.</p>
+<table>
+<thead>
+<tr>
+<th>Purchase button label</th>
+<th>Light mode</th>
+<th>Dark mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Released, white</td>
+<td>3.1:1</td>
+<td>2.5:1</td>
+</tr>
+<tr>
+<td>Revised, dark</td>
+<td>5.3:1</td>
+<td>6.4:1</td>
+</tr>
+</tbody>
+</table>
+<p>The revised button meets the AA contrast level in both modes. The change is in the design file, not in the released app. Some other colors still need the same work. For example, the “On time” label passes in light mode at 12.8:1, but reaches only 2.4:1 in dark mode.</p>
+<ul>
+<li><strong>Check the pairs, not the palette.</strong> A color can be fine on its own and still fail with the text placed on it.</li>
+<li><strong>Check dark mode separately.</strong> The same status passes in one mode and fails in the other.</li>
+</ul>
+<h3 id="what-i-would-do-next">What I would do next</h3>
+<ul>
+<li><strong>Fix the remaining pairs.</strong> I would start with the status labels in dark mode, then the green and gray text on light backgrounds.</li>
+<li><strong>Make the button taller.</strong> It is 32 units high in the design. Android recommends touch targets of at least 48.</li>
+<li><strong>Agree on a measure before the change.</strong> I would record how many people tap the button and how many finish buying, before and after the release. For flight status, I would count support calls about flights.</li>
+</ul>
+</div></article><section class="wrap section"><h2 class="h2 more-title" data-reveal>Latest projects</h2><div class="projects"><a class="project" href="/projects/cartroubleshoot/" data-reveal style="--d:0s"><span class="project-top"><strong>CarTroubleshoot</strong><span>Product design</span></span><span class="project-img"><img src="/art-lime/cartroubleshoot.svg" alt="" width="1160" height="860" loading="lazy" decoding="async" style="view-transition-name:art-cartroubleshoot"></span></a><a class="project" href="/projects/vakilbashi/" data-reveal style="--d:0.1s"><span class="project-top"><strong>Vakilbashi</strong><span>Product design</span></span><span class="project-img"><img src="/art-lime/vakilbashi.svg" alt="" width="1160" height="860" loading="lazy" decoding="async" style="view-transition-name:art-vakilbashi"></span></a></div></section></main><footer><section class="wrap cta-wrap"><div class="card cta" data-reveal><div class="card-in"><h2 class="h2">Have a role in mind? Let’s talk it through</h2><p class="lead">Tell me about the team and the problem</p><a href="/contact/" class="btn btn-dark btn-lg"><span>Get in Touch</span><span class="btn-icon"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg><svg class="icon" width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a><p class="avail"><i class="dot"></i>Open to new roles</p><ul class="socials"><li><a href="https://www.linkedin.com/in/afsaneh-nickpour/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,40V216a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8H216A8,8,0,0,1,224,40Z" opacity="0.2"/><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></svg></a></li><li><a href="https://dribbble.com/afsanehnickpour" target="_blank" rel="noopener" aria-label="Dribbble"><svg class="icon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2"/><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm87.65,96.18Q211.83,120,208,120a168.58,168.58,0,0,0-43.94,5.84A166.52,166.52,0,0,0,150.61,96a168.32,168.32,0,0,0,38.2-31.55A87.78,87.78,0,0,1,215.65,120.18ZM176.28,54.46A151.75,151.75,0,0,1,142,82.52a169.22,169.22,0,0,0-38.63-39,88,88,0,0,1,73,10.94ZM85.65,50.88a153.13,153.13,0,0,1,42,39.18A151.82,151.82,0,0,1,64,104a154.19,154.19,0,0,1-20.28-1.35A88.39,88.39,0,0,1,85.65,50.88ZM40,128a87.73,87.73,0,0,1,.53-9.64A168.85,168.85,0,0,0,64,120a167.84,167.84,0,0,0,72.52-16.4,150.82,150.82,0,0,1,12.31,27.13,167.11,167.11,0,0,0-24.59,11.6,169.22,169.22,0,0,0-55.07,51.06A87.8,87.8,0,0,1,40,128Zm42,75a152.91,152.91,0,0,1,50.24-46.79,148.81,148.81,0,0,1,20.95-10,152.48,152.48,0,0,1,3.73,33.47,152.93,152.93,0,0,1-3.49,32.56A87.92,87.92,0,0,1,82,203Zm89.06,1.73a170,170,0,0,0,1.86-25,168.69,168.69,0,0,0-4.45-38.47A152.31,152.31,0,0,1,208,136q3.8,0,7.61.19A88.13,88.13,0,0,1,171.06,204.72Z"/></svg></a></li></ul><a class="mail" href="mailto:afsanehnickpour@gmail.com">afsanehnickpour@gmail.com</a></div></div></section><div class="legal-bar"><p>© 2026 Afsaneh Nickpour</p><p class="muted">Product Designer</p><p><a href="/legal/privacy-policy/">Privacy Policy</a></p></div></footer><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.yxbAM5MO.js"></script></body></html>
